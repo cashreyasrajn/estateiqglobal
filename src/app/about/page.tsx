@@ -15,12 +15,6 @@ const team = [
     title: "Co-Founder, Estate Tax Strategist",
     bio: "Shreyas advises Indian families on the interplay of US federal estate tax, DTAA provisions, and India-centric trust structures. He focuses on translating complex cross-border regulations into actionable succession plans.",
   },
-  {
-    initials: "MT",
-    name: "Munzir Tandel",
-    title: "Co-Founder, Estate Tax Strategist",
-    bio: "Munzir specializes in structuring cross-border transactions and multi-generational wealth transfers. His work centers on compliance-first planning across US, Indian, and Middle Eastern jurisdictions.",
-  },
 ];
 
 const values = [
