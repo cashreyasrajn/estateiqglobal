@@ -8,6 +8,8 @@ export const metadata: Metadata = {
     "Learn about EstateIQ Global's mission to simplify cross-border estate planning for Indian residents with overseas assets.",
 };
 
+
+
 const values = [
   {
     title: "Precision",
