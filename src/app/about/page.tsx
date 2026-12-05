@@ -8,15 +8,6 @@ export const metadata: Metadata = {
     "Learn about EstateIQ Global's mission to simplify cross-border estate planning for Indian residents with overseas assets.",
 };
 
-const team = [
-  {
-    initials: "SR",
-    name: "Shreyas Raj",
-    title: "Co-Founder, Estate Tax Strategist",
-    bio: "Shreyas advises Indian families on the interplay of US federal estate tax, DTAA provisions, and India-centric trust structures. He focuses on translating complex cross-border regulations into actionable succession plans.",
-  },
-];
-
 const values = [
   {
     title: "Precision",
@@ -104,45 +95,15 @@ export default function AboutPage() {
       <section className="section-padding">
         <div className="container-site">
           <FadeIn>
-            <div className="mb-stack-lg border-l-4 border-primary pl-stack-sm">
+            <div className="border-l-4 border-primary pl-stack-sm">
               <span className="block font-sans text-label-lg text-primary">
                 OUR TEAM
               </span>
               <h2 className="mt-2 font-serif text-headline-xl text-on-surface">
-                Advisors who understand both sides of the border.
+                A team of professionals who understand both sides of the border.
               </h2>
             </div>
           </FadeIn>
-
-          <StaggerContainer
-            className="grid gap-stack-md md:grid-cols-2"
-            staggerDelay={0.15}
-          >
-            {team.map((member) => (
-              <StaggerItem key={member.initials}>
-                <div className="border border-outline-variant bg-surface p-stack-lg">
-                  <div className="flex items-start gap-6">
-                    <div className="flex size-20 shrink-0 items-center justify-center border border-outline-variant bg-surface-container-low">
-                      <span className="font-serif text-2xl font-medium text-on-surface">
-                        {member.initials}
-                      </span>
-                    </div>
-                    <div>
-                      <h3 className="font-serif text-headline-md text-on-surface">
-                        {member.name}
-                      </h3>
-                      <p className="mt-1 font-sans text-label-md text-on-surface-variant">
-                        {member.title}
-                      </p>
-                    </div>
-                  </div>
-                  <p className="mt-8 font-sans text-body-md text-on-surface-variant">
-                    {member.bio}
-                  </p>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
         </div>
       </section>
 
