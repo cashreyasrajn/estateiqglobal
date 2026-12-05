@@ -317,15 +317,6 @@ export default function HomePage() {
 
               <div className="grid gap-stack-md sm:grid-cols-2">
                 <div>
-                  <h4 className="mb-2 font-sans text-label-lg text-on-primary">PHONE</h4>
-                  <a
-                    href="tel:+917338292383"
-                    className="font-sans text-body-md text-on-primary-container underline underline-offset-4 transition-opacity hover:opacity-80"
-                  >
-                    +91 733 829 2383
-                  </a>
-                </div>
-                <div>
                   <h4 className="mb-2 font-sans text-label-lg text-on-primary">ADDRESS</h4>
                   <address className="not-italic font-sans text-body-md text-on-primary-container">
                     Bengaluru, Karnataka
