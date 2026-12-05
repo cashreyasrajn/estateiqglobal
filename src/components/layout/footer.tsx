@@ -35,12 +35,6 @@ export function Footer() {
           <h5 className="mb-4 font-sans text-label-lg text-primary">CONTACT</h5>
           <div className="flex flex-col gap-2">
             <a
-              href="tel:+917338292383"
-              className="font-sans text-caption text-on-surface-variant transition-colors hover:text-primary"
-            >
-              +91 733 829 2383
-            </a>
-            <a
               href="mailto:Business@florensservices.com"
               className="font-sans text-caption text-on-surface-variant transition-colors hover:text-primary"
             >
